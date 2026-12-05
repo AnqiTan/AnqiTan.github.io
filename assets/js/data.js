@@ -44,6 +44,12 @@ window.SITE = {
 
   // ---------- 首页 News：日期 + 一句话，新的放最上面 ----------
   news: [
+    { date: "Dec 2026", text: {
+      en: "🏆 Our team (with Jiahua Dong) won <strong>First Place</strong> in the <a href=\"https://ai.ncsa.illinois.edu/caii-announces-winners-of-the-2026-ashby-prize-in-computational-science-hackathon/\" target=\"_blank\">2026 Ashby Prize in Computational Science Hackathon</a> at NCSA for <strong>RETICLE</strong>, a pathology agent that measures, examines, and retrieves evidence." ,
+      zh: "🏆 我和 Jiahua Dong 的团队凭借病理智能体 <strong>RETICLE</strong>（测量、细看并检索证据）获得 NCSA <a href=\"https://ai.ncsa.illinois.edu/caii-announces-winners-of-the-2026-ashby-prize-in-computational-science-hackathon/\" target=\"_blank\">2026 Ashby Prize 计算科学黑客松</a><strong>第一名</strong>。" } },
+    { date: "Dec 2026", text: {
+      en: "Our first-author paper on <strong>LumaPF</strong>, a lateral-flow unscanned membrane analyzer for real-time quantitative salivary cortisol, was submitted to <strong>Biosensors and Bioelectronics</strong>.",
+      zh: "第一作者论文 <strong>LumaPF</strong>（用于实时定量唾液皮质醇的侧向流免扫描膜分析仪）已投稿 <strong>Biosensors and Bioelectronics</strong>。" } },
     { date: "Nov 2026", text: {
       en: "I will give an <strong>oral presentation</strong> on our portable plasmonic-fluor-enhanced lateral flow assay for salivary cortisol at the <strong><a href=\"https://www.apha.org/events-and-meetings/apha-calendar/2026-apha-annual-meeting-and-expo\" target=\"_blank\">APHA 2026 Annual Meeting and Expo</a></strong> in San Antonio (Nov 3).",
       zh: "我将在圣安东尼奥举行的 <strong><a href=\"https://www.apha.org/events-and-meetings/apha-calendar/2026-apha-annual-meeting-and-expo\" target=\"_blank\">APHA 2026 年会</a></strong>上就便携式 plasmonic-fluor 增强侧向流唾液皮质醇检测做<strong>口头报告</strong>（11 月 3 日）。" } },
@@ -90,12 +96,12 @@ window.SITE = {
   publications: [
     {
       selected: true,
-      venue: "In Prep.",
+      venue: "Submitted",
       badge: "First Author",
       image: "",
       title: "LumaPF, a Lateral-Flow Unscanned Membrane Analyzer for Plasmonic Fluor: Real-Time Imaging of Competitive Assay Kinetics for Quantitative Salivary Cortisol",
       authors: "Anqi Tan, Yuxiong Liu, Siun Lee, Han Keun Lee, Kai-Ning Wang, Tasfia Ashrafee, Ami Patel, Saurabh Umrao, Srikanth Singamaneni, Jenna L. Riis, Jacinda K. Dariotis, and Brian T. Cunningham",
-      venueFull: "Manuscript in preparation",
+      venueFull: "Submitted to Biosensors and Bioelectronics",
       highlights: [],
       links: {},
       bibtex: ""
@@ -132,7 +138,7 @@ window.SITE = {
       title: "RETICLE: A General-Purpose Pathology Agent That Measures, Looks Closer, and Retrieves Evidence",
       authors: "Anqi Tan*, Jiahua Dong*, Yuxiong Wang, Brian T. Cunningham, and Kun Wang (*equal contribution)",
       venueFull: "Manuscript in preparation",
-      highlights: [{ en: "Co-first author · Grew out of the 2026 Ashby Prize Computational Science Hackathon (NCSA)", zh: "共同第一作者 · 源自 2026 Ashby Prize 计算科学黑客松（NCSA）" }],
+      highlights: [{ en: "Co-first author · First Place, 2026 Ashby Prize Computational Science Hackathon (NCSA)", zh: "共同第一作者 · 2026 Ashby Prize 计算科学黑客松（NCSA）第一名" }],
       links: { CODE: "https://github.com/Dongjiahua/RETICLE" },
       bibtex: ""
     },
@@ -266,8 +272,8 @@ window.SITE = {
       featured: true,
       image: "assets/img/projects/reader-render.jpg",
       summary: {
-        en: "Designing a low-cost ($87 in parts), pocket-size (66 × 68 × 95 mm) near-infrared fluorescence reader for plasmonic-fluor-tagged paper test strips, built on a Raspberry Pi with 750 nm LED excitation, optical filtering, phone-controlled acquisition, and automated T/C quantification in about 20 seconds per strip. Its readings agree with a laboratory ImageQuant scanner (R² = 0.99, 3.2% CV) at a fraction of the size and cost. This reader is also the device platform for our DoD sepsis/ARDS project. First-author manuscript in preparation.",
-        zh: "设计一款低成本（物料约 87 美元）、口袋大小（66 × 68 × 95 mm）的近红外荧光读取仪，用于读取 plasmonic-fluor 标记的纸基试纸条：基于树莓派，750 nm LED 激发、光学滤波、手机控制采集与自动 T/C 定量，读一条试纸约 20 秒。读数与实验室 ImageQuant 扫描仪高度一致（R² = 0.99，CV 3.2%），而体积和成本大幅降低。该读取仪也是我们国防部脓毒症/ARDS 项目的设备平台。第一作者论文撰写中。" },
+        en: "Designing a low-cost ($87 in parts), pocket-size (66 × 68 × 95 mm) near-infrared fluorescence reader for plasmonic-fluor-tagged paper test strips, built on a Raspberry Pi with 750 nm LED excitation, optical filtering, phone-controlled acquisition, and automated T/C quantification in about 20 seconds per strip. Its readings agree with a laboratory ImageQuant scanner (R² = 0.99, 3.2% CV) at a fraction of the size and cost. This reader is also the device platform for our DoD sepsis/ARDS project. First-author paper submitted to Biosensors and Bioelectronics.",
+        zh: "设计一款低成本（物料约 87 美元）、口袋大小（66 × 68 × 95 mm）的近红外荧光读取仪，用于读取 plasmonic-fluor 标记的纸基试纸条：基于树莓派，750 nm LED 激发、光学滤波、手机控制采集与自动 T/C 定量，读一条试纸约 20 秒。读数与实验室 ImageQuant 扫描仪高度一致（R² = 0.99，CV 3.2%），而体积和成本大幅降低。该读取仪也是我们国防部脓毒症/ARDS 项目的设备平台。第一作者论文已投稿 Biosensors and Bioelectronics。" },
       meta: {
         "Role": { en: "Lead researcher", zh: "项目负责人" },
         "Lab": { en: "Nanosensors Group, UIUC", zh: "UIUC Nanosensors Group" },
@@ -509,6 +515,7 @@ window.SITE = {
 
   // ---------- 奖项（首页和 CV 页都会显示）----------
   awards: [
+    { name: { en: "First Place ($3,000), Ashby Prize in Computational Science Hackathon, NCSA, UIUC (RETICLE pathology agent)", zh: "UIUC NCSA Ashby Prize 计算科学黑客松 第一名（3000 美元，RETICLE 病理智能体）" }, date: "2026" },
     { name: { en: "First Place ($3,000), Ashby Prize in Computational Science Hackathon, NCSA, UIUC", zh: "UIUC NCSA Ashby Prize 计算科学黑客松 第一名（3000 美元）" }, date: "2025" },
     { name: { en: "Honorable Mention, Ashby Prize in Computational Science Hackathon, NCSA, UIUC", zh: "UIUC NCSA Ashby Prize 计算科学黑客松 荣誉奖" }, date: "2024" },
     { name: { en: "National Silver Medal, China \"Internet+\" Innovation and Entrepreneurship Competition", zh: "中国“互联网+”大学生创新创业大赛 全国银奖" }, date: "2021" },
@@ -591,14 +598,14 @@ window.SITE = {
   experience: [
     { role: { en: "Graduate Research Assistant", zh: "研究助理（博士生）" }, org: { en: "Nanosensors Group, UIUC", zh: "UIUC Nanosensors Group" }, date: "Sep 2022 – Present", bullets: {
       en: [
-        "Built an $87 pocket-size NIR fluorescence reader for plasmonic-fluor-tagged lateral flow strips end to end: 750 nm excitation and custom optical filtering, Raspberry Pi imaging hardware, and an Android control app (Kotlin); reads a strip in 20 s and agrees with a lab ImageQuant scanner (R² = 0.99, 3.2% CV). First-author manuscript in preparation.",
+        "Built an $87 pocket-size NIR fluorescence reader for plasmonic-fluor-tagged lateral flow strips end to end: 750 nm excitation and custom optical filtering, Raspberry Pi imaging hardware, and an Android control app (Kotlin); reads a strip in 20 s and agrees with a lab ImageQuant scanner (R² = 0.99, 3.2% CV). First-author paper submitted to Biosensors and Bioelectronics.",
         "Wrote the reader's analysis pipeline (automated test/control-line detection, background correction, 4PL calibration) that converts strip images into hormone concentrations.",
         "Leading development of the portable fluorescence reader for a $4.87M DoD (PRMRP) project on point-of-care phenotyping of sepsis and ARDS, in collaboration with Stanford, WashU, and UCSF; the reader has been delivered to WashU and is testing patient urine samples.",
         "Leading the Live Hormone project: a competitive LFA platform for real-time testosterone, cortisol, and progesterone monitoring; the salivary cortisol assay reaches ≤0.12 ng/mL, with saliva collected from 153 adults in an IRB-approved human-subject study (oral presentation, APHA 2026).",
         "Contributing to plasmon-enhanced LFAs for infectious disease detection and to reviews in Chemical Reviews and Lab on a Chip."
       ],
       zh: [
-        "独立完成一款物料成本 87 美元的口袋式近红外荧光读取仪，用于 plasmonic-fluor 标记的侧向流试纸条：750 nm 激发与定制光学滤波、树莓派成像硬件、Android 控制 App（Kotlin）；读一条试纸 20 秒，与实验室 ImageQuant 扫描仪高度一致（R² = 0.99，CV 3.2%）。第一作者论文撰写中。",
+        "独立完成一款物料成本 87 美元的口袋式近红外荧光读取仪，用于 plasmonic-fluor 标记的侧向流试纸条：750 nm 激发与定制光学滤波、树莓派成像硬件、Android 控制 App（Kotlin）；读一条试纸 20 秒，与实验室 ImageQuant 扫描仪高度一致（R² = 0.99，CV 3.2%）。第一作者论文已投稿 Biosensors and Bioelectronics。",
         "编写读取仪的分析算法（自动识别测试线/质控线、背景校正、4PL 标定），将试纸图像换算为激素浓度。",
         "负责美国国防部（PRMRP）487 万美元脓毒症/ARDS 即时表型检测项目中的便携式荧光读取仪研发，合作方包括斯坦福、圣路易斯华盛顿大学和 UCSF；读取仪已交付圣路易斯华盛顿大学，正在检测病人尿液样本。",
         "负责 Live Hormone 项目：基于竞争法侧向流检测的睾酮、皮质醇、孕酮实时监测平台；唾液皮质醇检测限 ≤0.12 ng/mL，已在经 IRB 批准的人体研究中采集 153 名成人唾液样本（APHA 2026 口头报告）。",
