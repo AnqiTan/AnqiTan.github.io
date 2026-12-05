@@ -19,8 +19,8 @@ const EDU = [
 
 // 每条 = 做了什么 + 怎么做的 + 结果/规模。动词统一：进行中用现在时，已结束用过去时。
 const BUL = {
-  reader: "Designed and built an <b>$87 pocket-size NIR fluorescence reader</b> for lateral flow strips end to end: 750 nm excitation and optical filtering, Raspberry Pi camera hardware, and an <b>Android app (Kotlin)</b> that quantifies test/control lines in <b>20 s per strip</b>; agrees with a lab ImageQuant scanner (<b>R² = 0.99</b>, <b>3.2% CV</b>); first-author manuscript in preparation.",
-  readerDx: "Designed and built an <b>$87 pocket-size NIR fluorescence reader</b> (750 nm excitation, Raspberry Pi camera, <b>Android app in Kotlin</b>) that quantifies test/control lines in <b>20 s per strip</b>; agrees with a lab ImageQuant scanner (<b>R² = 0.99</b>, <b>3.2% CV</b>); first-author manuscript in preparation.",
+  reader: "Designed and built an <b>$87 pocket-size NIR fluorescence reader</b> for lateral flow strips end to end: 750 nm excitation and optical filtering, Raspberry Pi camera hardware, and an <b>Android app (Kotlin)</b> that quantifies test/control lines in <b>20 s per strip</b>; agrees with a lab ImageQuant scanner (<b>R² = 0.99</b>, <b>3.2% CV</b>); first-author paper submitted to <i>Biosensors and Bioelectronics</i>.",
+  readerDx: "Designed and built an <b>$87 pocket-size NIR fluorescence reader</b> (750 nm excitation, Raspberry Pi camera, <b>Android app in Kotlin</b>) that quantifies test/control lines in <b>20 s per strip</b>; agrees with a lab ImageQuant scanner (<b>R² = 0.99</b>, <b>3.2% CV</b>); first-author paper submitted to <i>Biosensors and Bioelectronics</i>.",
   readerAI: "Built a reader image-analysis pipeline (<b>test/control-line detection, background correction, 4PL calibration</b>) that turns strip images into cortisol concentrations in an Android app (Kotlin).",
   readerSW: "Wrote the reader's analysis pipeline (<b>automated test/control-line detection, background correction, 4PL calibration</b>) that converts strip images into analyte concentrations.",
   dod: "Lead reader development for a <b>$4.87M DoD (PRMRP)</b> multi-site project with Stanford, WashU, and UCSF that builds a multiplexed IL-8/sTNFR-1 lateral flow test to classify sepsis/ARDS phenotypes at the bedside; delivered the reader to WashU, where it is <b>testing patient urine samples</b>.",
@@ -42,7 +42,7 @@ const EXP = (order) => [
 const PROJ = {
   stage: { head: "Mimicry Stage Lighting Control System (Senior Design, mechanical lead)", date: "Feb 2022 – May 2022",
     bullets: ["Designed a two-axis light manipulator (MATLAB kinematics, Euler–Lagrange torque analysis) and a 3D-printed/laser-cut portable structure (9.3 kg, 4.5 h battery); the light follows a handheld ESP32 + IMU controller in real time."] },
-  reticle: { head: "RETICLE: Pathology VLM Agent (co-first author)", date: "2026 – Present",
+  reticle: { head: "RETICLE: Pathology VLM Agent (co-first author) — 1st Place, Ashby Prize Hackathon 2026", date: "2026 – Present",
     bullets: ["Built the expert models, retrieval over 98K case reports and 592K images, agent framework, and evaluation; lifted metastasis-sizing and mitosis-counting accuracy from near chance (25–31%) to <b>66–72%</b>."] },
   crispr: { head: "CRISPR Mechanism Explainer (Ashby Prize Hackathon, NCSA) — 1st Place", date: "Oct 2025",
     bullets: ["Found label bias in the public benchmark, rebuilt a balanced validation set, and fine-tuned an LLM (Qwen3) to classify CRISPR screen outcomes and explain the mechanism; shipped a Gradio demo."] },
@@ -52,9 +52,9 @@ const PROJ = {
     bullets: ["Product lead for an automated, modular manipulator platform for standardized cell production."] },
 };
 
-// 投稿后把 "in preparation" 改成 "submitted"
-const PUBS = "<b>First author:</b> 3 manuscripts in preparation (LumaPF cortisol reader; active learning for particle counting; plasmonic LFA labels) · IEEE ICARM 2021. <b>Co-first author:</b> RETICLE (in preparation). <b>Co-author:</b> 4 journal papers (<i>Chemical Reviews</i>, <i>Lab on a Chip</i>, <i>ACS Nano Medicine</i>, <i>Biosensors</i>) and 1 Elsevier book chapter. <b>Talks:</b> APHA 2026 (oral), LOAC 2026.";
-const HONORS = "1st Place, Ashby Prize Computational Science Hackathon, NCSA (2025) · National Silver Medal, China \"Internet+\" Innovation & Entrepreneurship Competition (2021) · TA, BIOE/ECE 415 Biomedical Instrumentation Lab (2025) and ME 170 Computer-Aided Design (3 semesters)";
+// 投稿后把 "in preparation" 改成 "submitted"（LumaPF 已于 2026-12 投稿 BB）
+const PUBS = "<b>First author:</b> LumaPF cortisol reader (submitted, <i>Biosens. Bioelectron.</i>) · 2 in preparation (active learning for particle counting; plasmonic LFA labels) · IEEE ICARM 2021. <b>Co-first author:</b> RETICLE (in preparation). <b>Co-author:</b> 4 journal papers (<i>Chemical Reviews</i>, <i>Lab on a Chip</i>, <i>ACS Nano Medicine</i>, <i>Biosensors</i>) and 1 book chapter. <b>Talks:</b> APHA 2026 (oral), LOAC 2026.";
+const HONORS = "1st Place, Ashby Prize Computational Science Hackathon, NCSA (2026 and 2025) · National Silver Medal, China \"Internet+\" Innovation & Entrepreneurship Competition (2021) · TA, BIOE/ECE 415 Biomedical Instrumentation Lab (2025) and ME 170 Computer-Aided Design (3 semesters)";
 
 const SK = {
   bio: ["Biosensing", "lateral flow assays (competitive & sandwich), plasmonic-fluor labels, immunoassay optimization, ELISA, saliva/plasma sample prep, fluorescence imaging, IRB human-subject studies"],
