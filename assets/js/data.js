@@ -44,6 +44,9 @@ window.SITE = {
 
   // ---------- 首页 News：日期 + 一句话，新的放最上面 ----------
   news: [
+    { date: "Dec 2026", text: {
+      en: "🏆 Our team RETICLE won <strong>First Place</strong> in the <a href=\"https://ai.ncsa.illinois.edu/caii-announces-winners-of-the-2026-ashby-prize-in-computational-science-hackathon/\" target=\"_blank\">2026 Ashby Prize in Computational Science Hackathon</a> (NCSA &amp; Cancer Center at Illinois) with a pathology agent that measures, looks closer, and retrieves evidence. Our second first place in a row.",
+      zh: "🏆 我们的 RETICLE 团队在 <a href=\"https://ai.ncsa.illinois.edu/caii-announces-winners-of-the-2026-ashby-prize-in-computational-science-hackathon/\" target=\"_blank\">2026 Ashby Prize 计算科学黑客松</a>（NCSA 与伊利诺伊癌症中心联合举办）中获得<strong>第一名</strong>，项目是一个能测量、放大细看并检索证据的病理智能体。这是我们连续第二年获得第一名。" } },
     { date: "Nov 2026", text: {
       en: "I will give an <strong>oral presentation</strong> on our portable plasmonic-fluor-enhanced lateral flow assay for salivary cortisol at the <strong><a href=\"https://www.apha.org/events-and-meetings/apha-calendar/2026-apha-annual-meeting-and-expo\" target=\"_blank\">APHA 2026 Annual Meeting and Expo</a></strong> in San Antonio (Nov 3).",
       zh: "我将在圣安东尼奥举行的 <strong><a href=\"https://www.apha.org/events-and-meetings/apha-calendar/2026-apha-annual-meeting-and-expo\" target=\"_blank\">APHA 2026 年会</a></strong>上就便携式 plasmonic-fluor 增强侧向流唾液皮质醇检测做<strong>口头报告</strong>（11 月 3 日）。" } },
@@ -509,6 +512,7 @@ window.SITE = {
 
   // ---------- 奖项（首页和 CV 页都会显示）----------
   awards: [
+    { name: { en: "First Place ($3,000), Ashby Prize in Computational Science Hackathon, NCSA, UIUC", zh: "UIUC NCSA Ashby Prize 计算科学黑客松 第一名（3000 美元）" }, date: "2026" },
     { name: { en: "First Place ($3,000), Ashby Prize in Computational Science Hackathon, NCSA, UIUC", zh: "UIUC NCSA Ashby Prize 计算科学黑客松 第一名（3000 美元）" }, date: "2025" },
     { name: { en: "Honorable Mention, Ashby Prize in Computational Science Hackathon, NCSA, UIUC", zh: "UIUC NCSA Ashby Prize 计算科学黑客松 荣誉奖" }, date: "2024" },
     { name: { en: "National Silver Medal, China \"Internet+\" Innovation and Entrepreneurship Competition", zh: "中国“互联网+”大学生创新创业大赛 全国银奖" }, date: "2021" },
