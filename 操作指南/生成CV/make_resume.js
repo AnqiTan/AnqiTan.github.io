@@ -103,6 +103,14 @@ const VARIANTS = [
     proj: [PROJ.reticle, PROJ.crispr],
     skills: [SK.ai, SK.bio, SK.hw, SK.lang],
   },
+  {
+    id: "hardware-research",
+    headline: "Ph.D. Student, Bioengineering · Seeking 2027 Research Internship in Optical Biosensing & Health Hardware",
+    summary: "Builds portable optical biosensing instruments and the analysis software that reads them, and validates both on human samples.",
+    exp: EXP(["reader", "cortisolShort", "dodShort", "counting"]),
+    proj: [PROJ.reticle],
+    skills: [SK.optics, ["Engineering", "SolidWorks, Fusion 360, 3D printing, laser cutting, optical/instrument design, COMSOL"], SK.bio, ["AI & Software", "Python, PyTorch, image processing, VLM/LLM agents, active learning, Android (Kotlin), MATLAB"], SK.lang],
+  },
 ];
 
 // ==================== 排版 ====================
