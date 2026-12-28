@@ -14,6 +14,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 // ==================== 素材库（措辞在这里改）====================
 const EDU = [
   ["Ph.D. in Bioengineering, University of Illinois Urbana-Champaign", "Aug 2022 – Expected Dec 2027", "Advisor: Prof. Brian T. Cunningham · Nanosensors Group"],
+  ["M.S. in Bioengineering, University of Illinois Urbana-Champaign", "Fall 2026", ""],
   ["B.S. in Mechanical Engineering (dual degree), UIUC & Zhejiang University", "Aug 2018 – Jun 2022", ""],
 ];
 
@@ -116,7 +117,7 @@ const VARIANTS = [
 // ==================== 排版 ====================
 const entry = (e) => `<div class="entry"><span class="l">${esc(e.head)}</span><span class="r">${esc(e.date)}</span></div><ul>${e.bullets.map((b) => `<li>${b}</li>`).join("")}</ul>`;
 const render = (v) => `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Resume - ${esc(S.name)}</title><style>
-@page { size: Letter; margin: 0.42in 0.6in; }
+@page { size: Letter; margin: 0.36in 0.6in; }
 body { font-family: Calibri, "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.24; color: #1f1f1f; margin: 0; }
 a { color: #8C2F26; text-decoration: none; }
 h1 { text-align: center; font-size: 20pt; margin: 0; letter-spacing: .02em; }
@@ -124,7 +125,7 @@ h1 { text-align: center; font-size: 20pt; margin: 0; letter-spacing: .02em; }
 .contact { text-align: center; margin-bottom: 3pt; }
 .sep { color: #999; margin: 0 7pt; }
 .summary { margin: 3pt 0 0; font-style: italic; color: #333; text-align: center; }
-h2 { font-size: 10.5pt; color: #8C2F26; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1pt solid #8C2F26; padding-bottom: 1pt; margin: 7pt 0 2pt; }
+h2 { font-size: 10.5pt; color: #8C2F26; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1pt solid #8C2F26; padding-bottom: 1pt; margin: 5pt 0 2pt; }
 .entry { display: flex; justify-content: space-between; gap: 12pt; margin-top: 3pt; font-weight: 700; }
 .entry .r { white-space: nowrap; font-weight: 400; }
 .note { font-style: italic; }
