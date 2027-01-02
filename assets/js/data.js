@@ -16,19 +16,19 @@ window.SITE = {
   brand: { en: "Anqi Tan", zh: "谭安琪" },   // 左上角显示的名字
   title: { en: "Ph.D. Student in Bioengineering · University of Illinois Urbana-Champaign", zh: "伊利诺伊大学厄巴纳-香槟分校 · 生物工程博士生" },
   photo: "assets/img/photo.jpg",  // 首页头像
-  cv: "assets/cv.pdf",            // CV PDF 路径
-  updated: "Oct 23, 2026",        // 页脚 "Last updated"
+  cv: "assets/cv.pdf?v=20270102",            // CV PDF 路径
+  updated: "Jan 2, 2027",        // 页脚 "Last updated"
 
   // 首页自我介绍：每个字符串是一段。可用 <strong>加粗</strong> 和 <a href="...">链接</a>
   intro: {
     en: [
       "I am a Ph.D. student in <strong>Bioengineering</strong> at <strong>UIUC</strong>, working with <a href=\"https://nano.ece.illinois.edu/people/brian-t-cunningham/\" target=\"_blank\">Prof. Brian T. Cunningham</a> in the <a href=\"https://nano.ece.illinois.edu\" target=\"_blank\">Nanosensors Group</a>. I build <strong>biosensing devices for point-of-care diagnostics</strong>: <strong>portable optical readers</strong>, together with the <strong>hardware and software</strong> that turn ultrasensitive plasmon-enhanced lateral flow tests into quantitative measurements, with applications from infectious disease detection to real-time hormone monitoring.",
-      "I am passionate about bridging biomedical monitoring with engineering so that people can better understand their own health. Before my Ph.D., I received B.S. degrees in Mechanical Engineering from both UIUC and Zhejiang University, where I led a national-level research project on surgical robot mechanism design and was product leader of an intelligent cell culture platform that won a <strong>National Silver Medal</strong> in the China \"Internet+\" Competition.",
+      "I am passionate about bridging biomedical monitoring with engineering so that people can better understand their own health. During my Ph.D., I also received an <strong>M.S. in Bioengineering</strong> from UIUC (December 2026). Before my Ph.D., I received B.S. degrees in Mechanical Engineering from both UIUC and Zhejiang University, where I led a national-level research project on surgical robot mechanism design and was product leader of an intelligent cell culture platform that won a <strong>National Silver Medal</strong> in the China \"Internet+\" Competition.",
       "🙋 Feel free to reach out via <a href=\"mailto:anqitan2@illinois.edu\">email</a> if you are interested in my research."
     ],
     zh: [
       "我是<strong>伊利诺伊大学厄巴纳-香槟分校（UIUC）生物工程系</strong>的博士生，师从 <a href=\"https://nano.ece.illinois.edu/people/brian-t-cunningham/\" target=\"_blank\">Brian T. Cunningham 教授</a>，就读于 <a href=\"https://nano.ece.illinois.edu\" target=\"_blank\">Nanosensors Group（纳米传感器课题组）</a>。我做的是<strong>面向即时诊断（POC）的生物传感器件</strong>：<strong>便携式光学读取仪</strong>，以及把超灵敏的等离激元增强侧向流检测（LFA）变成定量结果的<strong>硬件与软件</strong>，应用范围从传染病检测到实时激素监测。",
-      "我希望把生物医学监测与工程设计结合起来，让每个人都能更好地了解自己的身体状况。博士之前，我获得了 UIUC 与浙江大学的机械工程双学士学位；本科期间主持了国家级大学生创新训练项目，研究微创手术机器人机构设计，并作为产品负责人参与“智能细胞培养平台”项目，获得中国“互联网+”大学生创新创业大赛<strong>全国银奖</strong>。",
+      "我希望把生物医学监测与工程设计结合起来，让每个人都能更好地了解自己的身体状况。我已于 2026 年 12 月在读博期间获得 UIUC <strong>生物工程硕士学位</strong>。博士之前，我获得了 UIUC 与浙江大学的机械工程双学士学位；本科期间主持了国家级大学生创新训练项目，研究微创手术机器人机构设计，并作为产品负责人参与“智能细胞培养平台”项目，获得中国“互联网+”大学生创新创业大赛<strong>全国银奖</strong>。",
       "🙋 如果你对我的研究感兴趣，欢迎通过<a href=\"mailto:anqitan2@illinois.edu\">邮件</a>联系我。"
     ]
   },
@@ -44,6 +44,9 @@ window.SITE = {
 
   // ---------- 首页 News：日期 + 一句话，新的放最上面 ----------
   news: [
+    { date: "Dec 2026", text: {
+      en: "🎓 Received my <strong>M.S. in Bioengineering</strong> from UIUC.",
+      zh: "🎓 获得 UIUC <strong>生物工程硕士学位</strong>。" } },
     { date: "Dec 2026", text: {
       en: "🏆 Our team RETICLE won <strong>First Place</strong> in the <a href=\"https://ai.ncsa.illinois.edu/caii-announces-winners-of-the-2026-ashby-prize-in-computational-science-hackathon/\" target=\"_blank\">2026 Ashby Prize in Computational Science Hackathon</a> (NCSA &amp; Cancer Center at Illinois) with a pathology agent that measures, looks closer, and retrieves evidence. Our second first place in a row.",
       zh: "🏆 我们的 RETICLE 团队在 <a href=\"https://ai.ncsa.illinois.edu/caii-announces-winners-of-the-2026-ashby-prize-in-computational-science-hackathon/\" target=\"_blank\">2026 Ashby Prize 计算科学黑客松</a>（NCSA 与伊利诺伊癌症中心联合举办）中获得<strong>第一名</strong>，项目是一个能测量、放大细看并检索证据的病理智能体。这是我们连续第二年获得第一名。" } },
@@ -580,10 +583,10 @@ window.SITE = {
   // ---------- CV 页“下载简历”卡片：PDF 由 操作指南/生成CV 下的脚本生成 ----------
   resumes: [
     { tag: { en: "Academic", zh: "学术" }, title: { en: "Full Academic CV", zh: "完整学术简历" }, desc: { en: "All publications, presentations, honors, teaching, and service (3 pages).", zh: "包含全部论文、学术报告、荣誉、教学与服务经历（3 页）。" }, file: "assets/cv.pdf" },
-    { tag: { en: "Industry", zh: "工业界" }, title: { en: "Optical & Hardware Systems", zh: "光学与硬件系统" }, desc: { en: "One-page resume emphasizing end-to-end instrument design: optics, mechanical, embedded hardware, and Android software.", zh: "一页版，突出仪器全链条设计：光学、机械、嵌入式硬件与 Android 软件。" }, file: "assets/resumes/hardware-systems/Anqi_Tan_Resume.pdf" },
-    { tag: { en: "Industry", zh: "工业界" }, title: { en: "Medical Devices & Instrumentation", zh: "医疗器械与仪器" }, desc: { en: "One-page resume emphasizing portable reader design, optics, and mechanical engineering.", zh: "一页版，突出便携读取仪、光学与机械设计。" }, file: "assets/resumes/medical-device/Anqi_Tan_Resume.pdf" },
-    { tag: { en: "Industry", zh: "工业界" }, title: { en: "Diagnostic Devices", zh: "诊断器械" }, desc: { en: "One-page resume emphasizing point-of-care readers for lateral flow tests and human-sample validation.", zh: "一页版，突出侧向流检测的即时读数仪与人体样本验证。" }, file: "assets/resumes/diagnostics/Anqi_Tan_Resume.pdf" },
-    { tag: { en: "Industry", zh: "工业界" }, title: { en: "AI & Data for Health", zh: "AI 与健康数据" }, desc: { en: "One-page resume emphasizing image analysis, LLM tools, and hackathon wins.", zh: "一页版，突出图像分析、大语言模型工具与黑客松获奖。" }, file: "assets/resumes/ai-health/Anqi_Tan_Resume.pdf" }
+    { tag: { en: "Industry", zh: "工业界" }, title: { en: "Optical & Hardware Systems", zh: "光学与硬件系统" }, desc: { en: "One-page resume emphasizing end-to-end instrument design: optics, mechanical, embedded hardware, and Android software.", zh: "一页版，突出仪器全链条设计：光学、机械、嵌入式硬件与 Android 软件。" }, file: "assets/resumes/hardware-systems/Anqi_Tan_Resume.pdf?v=20270102" },
+    { tag: { en: "Industry", zh: "工业界" }, title: { en: "Medical Devices & Instrumentation", zh: "医疗器械与仪器" }, desc: { en: "One-page resume emphasizing portable reader design, optics, and mechanical engineering.", zh: "一页版，突出便携读取仪、光学与机械设计。" }, file: "assets/resumes/medical-device/Anqi_Tan_Resume.pdf?v=20270102" },
+    { tag: { en: "Industry", zh: "工业界" }, title: { en: "Diagnostic Devices", zh: "诊断器械" }, desc: { en: "One-page resume emphasizing point-of-care readers for lateral flow tests and human-sample validation.", zh: "一页版，突出侧向流检测的即时读数仪与人体样本验证。" }, file: "assets/resumes/diagnostics/Anqi_Tan_Resume.pdf?v=20270102" },
+    { tag: { en: "Industry", zh: "工业界" }, title: { en: "AI & Data for Health", zh: "AI 与健康数据" }, desc: { en: "One-page resume emphasizing image analysis, LLM tools, and hackathon wins.", zh: "一页版，突出图像分析、大语言模型工具与黑客松获奖。" }, file: "assets/resumes/ai-health/Anqi_Tan_Resume.pdf?v=20270102" }
   ],
 
   // ---------- CV 页面上的摘要（PDF 之外的网页版简历）----------
